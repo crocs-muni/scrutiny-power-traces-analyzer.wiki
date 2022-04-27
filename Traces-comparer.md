@@ -1,5 +1,7 @@
 Traces comparer serves to create refrence profiles of smart cards based on the measured power traces and also has functionality to compare the reference profile with newly measured profile. The reference profile represents the correct power traces of power traces measured by some trusted authority or laboratory. The end-user measures power traces of the cryptographic operations on the purchased smart card. The user can use [the dedicated applet](https://github.com/crocs-muni/SPA-JavaCard-Applet) and [the cryptographic operations extractor](https://github.com/crocs-muni/SPA-Cryptographic-Operations-Extractor) [2]. After extraction of the of the power traces the user can compare his operations with the reference.
 
+![TracesComparer.png](https://raw.githubusercontent.com/martinftlsx/scrutiny-power-traces-analyzer/main/Images/TracesComparer.png)
+
 ### Usage
 
 ```
