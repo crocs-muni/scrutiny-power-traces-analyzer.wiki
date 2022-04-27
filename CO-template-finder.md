@@ -19,7 +19,7 @@ peaks
 ```
 
 
-### CO template finder _cotemp_ action input JSON
+### _cotemp_ action input JSON configuration
 
 | **Parameter** | **Description** |
 | ------------- | --------------- |
@@ -29,7 +29,7 @@ peaks
 | _mask_element_ | Character representing subsequence of the mask. |
 | _times_ | Possible lengths of the subsequence. |
 
-### CO template finder _cotemp_ action output JSON
+### _cotemp_ action output JSON configuration
 
 | **Parameter** | **Description** |
 | ------------- | --------------- |
@@ -41,7 +41,7 @@ peaks
 | _partial_results_ | Paths to the partial results visualizations. |
 | _used_config_ | Input configuration with structure from the input. |
 
-### CO template finder _peaks_ action output JSON
+### _peaks_ action output JSON configuration
 
 | **Parameter** | **Description** |
 | ------------- | --------------- |
