@@ -1,4 +1,4 @@
-Trace classifier is a module can be used to analyze power traces of unknown devices, which the user wants to classify based on the reference profiles database. The Trace classifier uses the reference profiles database to exhaustively search through all of the smart cards and cryptographic operations from the database to find known operations. Based on the results the user can generate reports with SCRUTINY framework. As the trace classifier uses reference profiles, its functionality is directly related to the Traces comparer module. 
+A trace classifier is a module that can be used to analyze power traces of unknown devices, which the user wants to classify based on the reference profiles database. The Trace classifier uses the reference profiles database to exhaustively search through all of the smart cards and cryptographic operations from the database to find known operations. Based on the results the user can generate reports with the SCRUTINY framework. As the trace classifier uses reference profiles, its functionality is directly related to the Traces comparer module. 
 
 ![TraceClassifier.png](https://raw.githubusercontent.com/martinftlsx/scrutiny-power-traces-analyzer/main/Images/TraceClassifier.png)
 
@@ -10,7 +10,7 @@ classify
     -c Path to the configuration.
     -p Probability value for t-distribution.
     -j Sliding window jump to make similarity search faster.
-    -g Flag to use graphic card.
+    -g Flag to use the graphic card.
 ```
 
 ### Output configuration JSON
