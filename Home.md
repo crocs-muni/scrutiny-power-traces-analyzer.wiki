@@ -1,1 +1,1 @@
-The wiki of SCRUTINY power traces analyzer consists of the information related to the use case of each module. The wiki describes usage and related formats of the JSON configurations.
+The wiki of the SCRUTINY power traces analyzer consists of the information related to the use case of each module. The wiki describes the usage and related formats of the JSON configurations.
